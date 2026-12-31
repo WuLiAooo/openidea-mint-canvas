@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Mint Canvas icon">
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
   <rect x="4" y="4" width="120" height="120" rx="28" fill="#c7edcc" stroke="#2c91af" stroke-width="8"/>
   <path d="M25 91V37h13l26 33 26-33h13v54H89V61L70 85h-12L39 61v30H25Z" fill="#0000ff"/>
   <path d="M31 101c20-1 39-10 54-29" fill="none" stroke="#008000" stroke-width="5" stroke-linecap="round"/>
