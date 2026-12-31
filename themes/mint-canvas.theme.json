@@ -1,0 +1,8 @@
+{
+  "id": "mint-canvas",
+  "name": "Mint Canvas",
+  "kind": "light",
+  "tokens": {
+    "--bg-island": "#c7edcc"
+  }
+}

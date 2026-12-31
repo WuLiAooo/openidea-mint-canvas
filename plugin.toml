@@ -1,0 +1,18 @@
+id = "mint-canvas.theme"
+name = "Mint Canvas"
+version = "1.0.0"
+description = "A light OpenIDEA theme with a pale mint-green editor canvas, deep blue keywords, warm red strings, and green comments."
+authors = ["Mint Canvas contributors"]
+license = "MIT"
+change-notes = "Initial public release."
+categories = ["themes"]
+icon = "icon.svg"
+engines.openidea = "^1.26"
+
+[[screenshots]]
+path = "screenshots/mint-canvas-preview.png"
+alt = "OpenIDEA editor preview with a pale mint-green background, blue keywords, red strings, and green comments"
+
+[[contributes.themes]]
+path = "themes/mint-canvas.theme.json"
+editor-scheme = "themes/mint-canvas.scheme.json"
